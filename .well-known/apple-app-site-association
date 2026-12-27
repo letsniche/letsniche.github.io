@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "47W8A2C6H4.com.eddyhong.niche"
+        ],
+        "components": [
+          {
+            "/": "/share.html",
+            "comment": "Shared plans and invites"
+          }
+        ]
+      }
+    ]
+  }
+}
